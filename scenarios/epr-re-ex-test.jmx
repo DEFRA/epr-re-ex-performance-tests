@@ -6131,7 +6131,7 @@ vars.put(&quot;modifiedPayload&quot;, JsonOutput.toJson(payload))</stringProp>
           </IfController>
           <hashTree>
             <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="PUT External Accreditation HTTP Request" enabled="true">
-              <stringProp name="TestPlan.comments">An accreditation after 2026 comes from the registration service. This dev route stands in for it, and holds only while the backend reads those accreditations from its external-accreditations collection, as it does with Reg Accred switched off.</stringProp>
+              <stringProp name="TestPlan.comments">An accreditation after 2026 comes from the registration service. This dev route stands in for it, and holds only while the backend reads those accreditations from its external-accreditations collection, as it does while EXTERNAL_ACCREDITATION_SOURCE is MONGO_STUB_COLLECTION.</stringProp>
               <stringProp name="HTTPSampler.domain">${EPR_BACKEND_HOST}</stringProp>
               <stringProp name="HTTPSampler.port">${EPR_BACKEND_PORT}</stringProp>
               <stringProp name="HTTPSampler.protocol">${HTTP_PROTOCOL}</stringProp>
