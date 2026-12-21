@@ -7896,6 +7896,16 @@ def body = prev.getResponseDataAsString()
               <intProp name="Assertion.test_type">2</intProp>
             </ResponseAssertion>
             <hashTree/>
+            <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="Signed In Assertion" enabled="true">
+              <collectionProp name="Asserion.test_strings">
+                <stringProp name="unauthorised">&lt;h1 class=&quot;govuk-heading-l&quot;&gt;Unauthorised&lt;/h1&gt;</stringProp>
+              </collectionProp>
+              <stringProp name="Assertion.custom_message">Sign in failed: the callback showed the unauthorised page</stringProp>
+              <stringProp name="Assertion.test_field">Assertion.response_data</stringProp>
+              <boolProp name="Assertion.assume_success">false</boolProp>
+              <intProp name="Assertion.test_type">20</intProp>
+            </ResponseAssertion>
+            <hashTree/>
           </hashTree>
         </hashTree>
         <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="EPR RE EX Admin View Organisations page" enabled="true">
